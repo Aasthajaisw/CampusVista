@@ -1,0 +1,124 @@
+*{
+	margin:0;
+	padding:0;
+}
+body::-webkit-scrollbar {
+	width: 5px !important;
+	height: 5px !important;
+}
+body::-webkit-scrollbar-track {
+	background: #3838387c !important;
+}
+body::-webkit-scrollbar-thumb {
+	background-color: #e0120ba4 !important;
+	border: 1px solid #ff020279 !important;
+	border-radius: 1px !important;
+}
+.header{
+	min-height: 100vh;
+    width: 100%;
+}
+nav{
+	background:whitesmoke;
+}
+.image img{
+	width: 150px;
+}
+.nav-links{
+	display: flex;
+	float: right;
+}
+ul{
+	list-style:none;
+	width: 100%;
+}
+ul li{
+	display: table-cell;
+	padding: 20px;
+}
+a{
+	text-decoration: none;
+	color: black;
+	font-size: 18px;
+}
+.row{
+	margin-top: auto;
+	display: flex;
+}
+.row coulmn{
+	width:33.33%;
+	padding:5px;
+}
+.row img{
+	width: 300px;
+    padding:20px;
+}
+.row{
+	display: flex;
+}
+.row column{
+	width:33.33%;
+	padding:5px;
+}
+.row img{
+	width:300px;
+	padding:20px;
+}
+
+/* Gallery Page Styles */
+.gallery-section {
+    padding: 80px 0;
+    background: var(--background-light);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: var(--white);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .gallery-item img {
+        height: 250px;
+    }
+}
